@@ -1,0 +1,17 @@
+# Maralux Tintas - Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://maralux.com.br/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 10
+
+# Disallow admin areas (if any in future)
+Disallow: /admin/
+Disallow: /api/
+
+# Allow all images
+User-agent: Googlebot-Image
+Allow: /
